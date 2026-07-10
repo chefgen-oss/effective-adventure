@@ -1,0 +1,33 @@
+{
+  "name": "realtime-shim",
+  "version": "1.0.0",
+  "description": "Zero-config dual-protocol proxy: legacy Realtime API v1 WebSocket → GPT-5.6 v2 event-stream + WebRTC migration shim",
+  "main": "src/index.js",
+  "bin": {
+    "realtime-shim": "./bin/realtime-shim.js"
+  },
+  "scripts": {
+    "start": "node bin/realtime-shim.js",
+    "test": "node --test test/*.test.js",
+    "lint": "eslint src/ bin/"
+  },
+  "keywords": [
+    "openai",
+    "realtime",
+    "api",
+    "migration",
+    "websocket",
+    "webrtc",
+    "voice",
+    "proxy",
+    "shim"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
