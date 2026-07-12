@@ -1,0 +1,28 @@
+{
+  "name": "@meta-ai/budget-shield",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "meta-ai",
+    "muse-spark",
+    "budget",
+    "cost-control",
+    "openai-compatible",
+    "agent"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^10.7.0",
+    "jest": "^30.4.2"
+  }
+}
